@@ -38,5 +38,9 @@
   {
     "topic": "How to build a simple expense tracker with Python and SQLite",
     "title": "Build a Simple Expense Tracker with Python and SQLite"
+  },
+  {
+    "topic": "How to scrape a website with Python and BeautifulSoup for beginners",
+    "title": "How to Scrape a Website with Python and BeautifulSoup (Step-by-Step)"
   }
 ]

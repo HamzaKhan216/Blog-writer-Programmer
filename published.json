@@ -42,5 +42,9 @@
   {
     "topic": "How to scrape a website with Python and BeautifulSoup for beginners",
     "title": "How to Scrape a Website with Python and BeautifulSoup (Step-by-Step)"
+  },
+  {
+    "topic": "How to clean messy CSV data with Python and pandas",
+    "title": "How to Clean Messy CSV Data with Python and Pandas"
   }
 ]

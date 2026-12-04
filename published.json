@@ -46,5 +46,9 @@
   {
     "topic": "How to clean messy CSV data with Python and pandas",
     "title": "How to Clean Messy CSV Data with Python and Pandas"
+  },
+  {
+    "topic": "How to schedule a Python script to run automatically on Windows and Linux",
+    "title": "How to Schedule Python Scripts on Windows and Linux (2024 Guide)"
   }
 ]

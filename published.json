@@ -50,5 +50,9 @@
   {
     "topic": "How to schedule a Python script to run automatically on Windows and Linux",
     "title": "How to Schedule Python Scripts on Windows and Linux (2024 Guide)"
+  },
+  {
+    "topic": "How to fix ModuleNotFoundError in Python",
+    "title": "How to Fix ModuleNotFoundError in Python (Easy Steps)"
   }
 ]

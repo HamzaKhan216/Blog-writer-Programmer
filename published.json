@@ -54,5 +54,9 @@
   {
     "topic": "How to fix ModuleNotFoundError in Python",
     "title": "How to Fix ModuleNotFoundError in Python (Easy Steps)"
+  },
+  {
+    "topic": "How to fix 'pip is not recognized as an internal or external command'",
+    "title": "Fix 'pip is not recognized' Error: Python Path Tutorial"
   }
 ]

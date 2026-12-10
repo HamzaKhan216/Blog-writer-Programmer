@@ -58,5 +58,9 @@
   {
     "topic": "How to fix 'pip is not recognized as an internal or external command'",
     "title": "Fix 'pip is not recognized' Error: Python Path Tutorial"
+  },
+  {
+    "topic": "How to fix IndentationError: unexpected indent in Python",
+    "title": "How to Fix IndentationError: unexpected indent in Python"
   }
 ]

@@ -62,5 +62,9 @@
   {
     "topic": "How to fix IndentationError: unexpected indent in Python",
     "title": "How to Fix IndentationError: unexpected indent in Python"
+  },
+  {
+    "topic": "How to fix KeyError in Python dictionaries",
+    "title": "How to Fix KeyError in Python Dictionaries: A Beginner's Guide"
   }
 ]

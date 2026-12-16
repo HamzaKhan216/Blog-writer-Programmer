@@ -70,5 +70,9 @@
   {
     "topic": "How to fix UnicodeDecodeError when reading files in Python",
     "title": "How to Fix UnicodeDecodeError in Python: A Beginner's Guide"
+  },
+  {
+    "topic": "How to download all images from a web page with Python",
+    "title": "How to Download All Images from a Web Page with Python"
   }
 ]

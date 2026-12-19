@@ -78,5 +78,9 @@
   {
     "topic": "How to create a password generator in Python",
     "title": "How to Create a Secure Password Generator in Python (Easy Tutorial)"
+  },
+  {
+    "topic": "How to automate filling Excel reports with openpyxl",
+    "title": "Automate Excel Reports with Python and openpyxl: Beginner Guide"
   }
 ]

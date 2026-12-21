@@ -82,5 +82,9 @@
   {
     "topic": "How to automate filling Excel reports with openpyxl",
     "title": "Automate Excel Reports with Python and openpyxl: Beginner Guide"
+  },
+  {
+    "topic": "How to compress images in bulk with Python and Pillow",
+    "title": "How to Batch Compress Images with Python and Pillow"
   }
 ]

@@ -86,5 +86,9 @@
   {
     "topic": "How to compress images in bulk with Python and Pillow",
     "title": "How to Batch Compress Images with Python and Pillow"
+  },
+  {
+    "topic": "How to build a simple AI chatbot script in Python with the Gemini API",
+    "title": "How to Build a Simple AI Chatbot with Python and Gemini API"
   }
 ]

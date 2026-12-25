@@ -90,5 +90,9 @@
   {
     "topic": "How to build a simple AI chatbot script in Python with the Gemini API",
     "title": "How to Build a Simple AI Chatbot with Python and Gemini API"
+  },
+  {
+    "topic": "How to summarize text files automatically with Python and an LLM API",
+    "title": "How to Automate Text Summarization with Python and OpenAI API"
   }
 ]

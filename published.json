@@ -94,5 +94,9 @@
   {
     "topic": "How to summarize text files automatically with Python and an LLM API",
     "title": "How to Automate Text Summarization with Python and OpenAI API"
+  },
+  {
+    "topic": "How to fix React useEffect running twice",
+    "title": "React useEffect Running Twice: Why It Happens and How to Fix It"
   }
 ]

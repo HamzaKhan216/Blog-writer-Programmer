@@ -98,5 +98,9 @@
   {
     "topic": "How to fix React useEffect running twice",
     "title": "React useEffect Running Twice: Why It Happens and How to Fix It"
+  },
+  {
+    "topic": "How to fix TypeError: Cannot read properties of undefined in JavaScript",
+    "title": "How to Fix 'TypeError: Cannot Read Properties of Undefined' in JavaScript"
   }
 ]

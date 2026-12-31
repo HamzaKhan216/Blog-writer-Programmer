@@ -102,5 +102,9 @@
   {
     "topic": "How to fix TypeError: Cannot read properties of undefined in JavaScript",
     "title": "How to Fix 'TypeError: Cannot Read Properties of Undefined' in JavaScript"
+  },
+  {
+    "topic": "How to fix CORS errors when calling an API from JavaScript",
+    "title": "How to Fix CORS Error in Fetch API (Step-by-Step Guide)"
   }
 ]

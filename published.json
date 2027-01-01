@@ -106,5 +106,9 @@
   {
     "topic": "How to fix CORS errors when calling an API from JavaScript",
     "title": "How to Fix CORS Error in Fetch API (Step-by-Step Guide)"
+  },
+  {
+    "topic": "How to fetch data from an API in React with useEffect",
+    "title": "How to Fetch Data in React with useEffect: A Beginner's Guide"
   }
 ]
